@@ -1,0 +1,85 @@
+1)git config:
+This command sets the author name and email address respectivly to be used with your commits
+
+2)git init:
+This command is used to start a new repository.
+->use: git init [repository name]
+
+3)git clone:
+This command is used to obtain a repository from an existing URL.
+->use: git clone [url]
+
+4)git add
+This command adds a file to the staging area
+->use: git add[file]
+->use: git add*(This command adds one or more to the staging area)
+
+5)git commit 
+This command records or snapshots the file permanently in the version history.
+->use: git commit -m "[Type in the commit message]"
+->use: it commit -a (This command commits any files you have added with the git add command and also commits any files you have changes since then)
+
+6)git diff
+This command shows the file differences which are not yet staged.
+->use: git diff
+->use: git diff -stages(This command shows the differences between the files in the staging area and the latest version present)
+->use: git diff [first branch] [second branch] (This command shows the difference between the two branches mentioned)
+
+7)git reset
+This command unstages the file, but it preserves the file contents
+->use: git reset[file]
+->use: git reset[commit] (This command undoes all the commits after the specifies commit and preserves the changes locally)
+->use: git reset -hard[commit] (This command discards all history)
+
+8)git status 
+This command lists all the files that have to be committed
+->use: git status
+
+9)git rm
+This command deleted the file from your working directory and stages the deletion
+->use: git rm [file]
+
+10)git log
+This command is used to list the version history for the current branch
+->use: git log
+->use: git log -follow[file] (This command lists version history for a file, including the renaming of files also)
+
+11)git show
+This command shows the metadata and content changes of the specified commit
+->use: git show[commit]
+
+12)git tag
+This command is used to give tags to specified commit
+->use: git tag [commitID]
+
+13)git branch
+This command lists all the local branches in the current repository
+->use: git branch
+->use: git branch [branch name] (This command creates a new branch)
+->use: git branch -d [branch name] (This command deletes the feature branch)
+
+14)git merge
+This command merges the specifies branch's history into the current branch
+->use: git merge [branch name]
+
+15)git remote 
+This command is used to connect your local repository to the remote server
+->use: git remote add [variable name] [Remote server link]
+
+16)git push
+This command sends the committed changes of master branch to your remote respository
+->use: git push [variable name] master
+->use: git push [variable name] [branch] (This command sends the branch commits to your remote repository)
+->use: git push -all [variable name] (This command pushes all branches to your remote repository)
+->use: git push [variable name] :[branch name] (This command deletes a branch on your remote repository)
+
+17)git pull
+This command fetches and merges changes on the remote server to your working directory
+->use: git pull [Repository Link] (This command fetches and merges changes on the remote server to your working directory)
+
+18)git stash
+This command temporarily stores all the modifies tracked files
+->use: git stash save
+->use: git stash pop (This command restores the most recenly stashed files)
+->use: git stash list (This command lists all stashed changesets)
+->use: git stash drop (This command discards the most recently stashed changeset)
